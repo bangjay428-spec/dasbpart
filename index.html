@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Absensi Murid</title>
+
+    <!-- Supabase CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📘 Laporan Absensi Murid</h1>
+
+        <!-- DROPDOWN KELAS -->
+        <label>Pilih Kelas:</label>
+        <select id="kelasSelect" class="dropdown"></select>
+
+        <!-- DOWNLOAD PER TANGGAL -->
+        <label>Pilih Tanggal:</label>
+        <input type="date" id="tanggalSelect" />
+
+        <button id="downloadExcelTanggal" class="btn-blue">
+            Download Berdasarkan Tanggal
+        </button>
+
+        <!-- DOWNLOAD MINGGUAN -->
+        <label>Download Mingguan:</label>
+        <button id="downloadExcelMinggu" class="btn-orange">
+            Download Absensi Minggu Ini
+        </button>
+
+        <!-- DOWNLOAD HARI INI -->
+        <button id="downloadExcel" class="btn-green">
+            Download Absensi Hari Ini
+        </button>
+
+        <!-- TABEL DATA -->
+        <table id="studentTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nama</th>
+                    <th>Kelas</th>
+                    <th>Status Hari Ini</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+    </div>
+
+    <!-- External JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
